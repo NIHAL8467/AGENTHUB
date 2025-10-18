@@ -1,0 +1,5 @@
+{
+  "name": "PromptEnhance.AI",
+  "description": "A tool that improves and rewrites AI prompts for better clarity, tone, and effectiveness using the Gemini API. Enhance your prompts for various platforms with customizable tone and style.",
+  "requestFramePermissions": []
+}
